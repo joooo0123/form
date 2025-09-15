@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Component - JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Custom Form Component</h1>
+  <div id="form-container"></div>
+
+  <script type="module">
+    import { createFormComponent } from './formComponent.js';
+
+    const container = document.getElementById('form-container');
+    const form = createFormComponent();
+    container.appendChild(form);
+  </script>
+</body>
+</html>
